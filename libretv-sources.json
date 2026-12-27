@@ -204,11 +204,6 @@
       "isAdult": false
     },
     {
-      "name": "艾旦影视",
-      "url": "http://lovedan.net/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "360",
       "url": "https://360zy.com/api.php/provide/vod",
       "isAdult": false
