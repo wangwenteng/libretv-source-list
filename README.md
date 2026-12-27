@@ -1,14 +1,14 @@
 # LibreTV 双源合集
 
-订阅里有 41 个点播接口和 2 个直播播放列表。
+订阅里有 39 个点播接口和 2 个直播播放列表。
 
 ## 固定订阅地址
 
 ```text
-https://raw.githubusercontent.com/wangwenteng/libretv-source-list/main/libretv-sources.json
+https://cdn.jsdelivr.net/gh/wangwenteng/libretv-source-list@main/libretv-sources.json
 ```
 
-在 LibreTV 的「设置 → 数据源 → 数据源订阅」中粘贴上述地址，点击「添加并同步」。看到「41 个点播源、2 个直播源」即表示配置导入完成。该文件为 LibreTV-SourceList 格式，不是「配置导入导出」中的整机备份文件。
+在 LibreTV 的「设置 → 数据源 → 数据源订阅」中粘贴上述地址，点击「添加并同步」。看到「39 个点播源、2 个直播源」即表示配置导入完成。该文件为 LibreTV-SourceList 格式，不是「配置导入导出」中的整机备份文件。
 
 这个链接指向同一个文件。后续更新仓库中的 `libretv-sources.json` 后，在 App 中重新同步即可，无需更换订阅地址。此仓库没有定时抓取上游的任务，不会自动跟随上游变化。
 
