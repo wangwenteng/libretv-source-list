@@ -5,7 +5,7 @@
 ## 固定订阅地址
 
 ```text
-https://raw.githubusercontent.com/haojun19980728-prog/libretv-source-list/main/libretv-sources.json
+https://raw.githubusercontent.com/wangwenteng/libretv-source-list/main/libretv-sources.json
 ```
 
 在 LibreTV 的「设置 → 数据源 → 数据源订阅」中粘贴上述地址，点击「添加并同步」。看到「41 个点播源、2 个直播源」即表示配置导入完成。该文件为 LibreTV-SourceList 格式，不是「配置导入导出」中的整机备份文件。
