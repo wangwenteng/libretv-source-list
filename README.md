@@ -5,7 +5,7 @@
 ## 固定订阅地址
 
 ```text
-https://cdn.jsdelivr.net/gh/wangwenteng/libretv-source-list@dc43d60/libretv-sources.json
+https://cdn.jsdelivr.net/gh/wangwenteng/libretv-source-list@main/libretv-sources.json
 ```
 
 在 LibreTV 的「设置 → 数据源 → 数据源订阅」中粘贴上述地址，点击「添加并同步」。看到「39 个点播源、2 个直播源」即表示配置导入完成。该文件为 LibreTV-SourceList 格式，不是「配置导入导出」中的整机备份文件。
@@ -14,8 +14,9 @@ https://cdn.jsdelivr.net/gh/wangwenteng/libretv-source-list@dc43d60/libretv-sour
 
 ### 更新订阅
 
-- 上面使用的是**提交固定链接**（`@dc43d60`）：CDN 永久缓存该版本，立即生效且不会因分支缓存延迟拿到旧文件。每次更新 `libretv-sources.json` 并推送后，把 README 里的提交号替换为最新 commit 即可。
-- 如果希望推送后无需改链接，可以使用分支链接 `https://cdn.jsdelivr.net/gh/wangwenteng/libretv-source-list@main/libretv-sources.json`，但 jsDelivr 对 `@main` 有最长约 12 小时缓存；需要立即刷新时请求 `https://purge.jsdelivr.net/gh/wangwenteng/libretv-source-list@main/libretv-sources.json` 后再同步。
+上面是 `@main` 分支链接，推送后无需更换订阅地址，但 jsDelivr 对分支有最长约 12 小时缓存；需要立即刷新时请求 `https://purge.jsdelivr.net/gh/wangwenteng/libretv-source-list@main/libretv-sources.json` 后再在 App 中同步。
+
+如需绕过分支缓存延迟，可临时改用提交固定链接（例如 `https://cdn.jsdelivr.net/gh/wangwenteng/libretv-source-list@dc43d60/libretv-sources.json`），每次推送后把提交号换成最新 commit。
 
 ## 来源与版本
 
